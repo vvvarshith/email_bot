@@ -1,0 +1,12 @@
+.env
+__pycache__/
+client_secret.json
+brothers.csv
+pledges.csv
+brothers_og.csv
+test.csv
+token.json
+test.py
+credentials.json
+.env.example
+credentials.json
